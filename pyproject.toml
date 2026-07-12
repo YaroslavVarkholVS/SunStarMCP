@@ -9,5 +9,6 @@ dependencies = [
     "openai>=2.45.0",
     "pdfplumber>=0.11.10",
     "pypdf>=6.14.2",
+    "python-dotenv>=1.2.2",
     "qdrant-client>=1.18.0",
 ]

@@ -1049,6 +1049,7 @@ dependencies = [
     { name = "openai" },
     { name = "pdfplumber" },
     { name = "pypdf" },
+    { name = "python-dotenv" },
     { name = "qdrant-client" },
 ]
 
@@ -1058,6 +1059,7 @@ requires-dist = [
     { name = "openai", specifier = ">=2.45.0" },
     { name = "pdfplumber", specifier = ">=0.11.10" },
     { name = "pypdf", specifier = ">=6.14.2" },
+    { name = "python-dotenv", specifier = ">=1.2.2" },
     { name = "qdrant-client", specifier = ">=1.18.0" },
 ]
 
